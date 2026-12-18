@@ -1,2 +1,2 @@
 # medical-insurance-cost-prediction
-A regression-based machine learning project for predicting medical insurance costs.
+Regression project to predict medical insurance cost using Linear Regression, Decision Tree, and Random Forest
